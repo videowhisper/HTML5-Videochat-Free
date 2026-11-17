@@ -1,6 +1,11 @@
-node_modules/
+node_modules
 build/
 .env*
 *.log
 .DS_Store
 .vscode/
+.nova/
+config.json
+settings.local.php
+uploads/
+*.map
