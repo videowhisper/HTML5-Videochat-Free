@@ -11,3 +11,7 @@ Advanced streaming selectors, presentation/collaboration interfaces and recorder
 No remote license check or runtime unlock exists in this edition. Signaling credentials are renewed through the authenticated host; the streaming account/service controls its own access and capacity. GPL users may modify this client: the profile is a product default, not a server-side enforcement or DRM claim.
 
 For WordPress use a compatible host/provider contract1. Hosts must preserve session proofs and reject unauthorized/unsupported paid engines. No companion is required for Free. Private Pro apps are supplied by a separately installed companion. Follow the host's terms/privacy/service disclosures.
+
+## Dependency security maintenance — 2026-12-20
+
+The Node transport dependency `ws` is pinned to 8.23.4 through the Engine.IO client override, addressing CVE-2026-140009 (fixed in 8.23.0). The lock also updates semver to 6.3.2 and 7.8.6 for GHSA-rfgr-cjwv-66j6. The existing browser client remains on Engine.IO 6.6.8 and the emitted JavaScript, CSS and media hashes are identical; the regenerated dependency notice and manifest reflect the lock. Clean install, build, existing tests, local polling/WebSocket upgrade/direct transport echo, and full npm audit passed with zero findings. Keep the override until upgrading Engine.IO client to a compatible release with a fixed ws range, and rerun the dependency and asset checks before removing it.
