@@ -50,7 +50,7 @@ import '../styles/Interface.css';
 
 class App extends React.Component {
 
-    version = '2026.11.17-free';
+    version = '2026.12.26-free';
 
     //set false before build
     devMode = false;
